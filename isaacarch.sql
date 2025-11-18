@@ -1,0 +1,8 @@
+CREATE DATABASE isaacarch;
+USE isaacarch;
+
+CREATE TABLE students(
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ name VARCHAR(150),
+ email VARCHAR(150)
+);
